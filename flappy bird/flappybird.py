@@ -15,13 +15,6 @@ font = pygame.font.SysFont('Bauhaus 93',60)
 bg = pygame.image.load('flappy bird/images/background.png')
 ground_image = pygame.image.load('flappy bird/images/grass.png')
 restart_image = pygame.image.load('flappy bird/images/restart.png')
-'''
-#-------------priya------------
-bg = pygame.image.load('L11flappyBird\img/bg.png') 
-ground_image = pygame.image.load('L11flappyBird\img\ground.png')  
-restart_image = pygame.image.load('L11flappyBird\img\Restart.png')  
-#------------------------------
-'''
 
 ground_scroll = 0
 scroll_speed = 5
@@ -177,4 +170,5 @@ pygame.quit()
 
 
         
+
 
